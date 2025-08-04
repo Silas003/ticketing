@@ -33,7 +33,7 @@ A Spring Boot 3.5 application for managing events, tickets, and user authenticat
 ```bash
 # Clone repo
 git clone <repo-url>
-cd eventapp
+cd ticketing
 
 # Build and run
 mvn spring-boot:run
